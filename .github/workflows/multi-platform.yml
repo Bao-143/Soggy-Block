@@ -1,0 +1,54 @@
+name: Build Geode Mod
+
+permissions:
+  contents: write
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - 'master'
+
+jobs:
+
+  build:
+    continue-on-error: true # continue even if build failed for some platform
+    strategy:
+    
+      fail-fast: false
+      matrix:
+        config:
+        - name: Windows
+          type: RelWithDebInfo
+          os: windows-latest
+
+        - name: macOS
+          os: macos-latest
+
+#        - name: Android32
+#          os: ubuntu-latest
+#          target: Android32
+
+        - name: Android64
+          os: ubuntu-latest
+          target: Android64
+
+        - name: iOS
+          os: macos-latest
+          target: iOS
+          
+    name: ${{ matrix.config.name }}
+    runs-on: ${{ matrix.config.os }}
+    steps:
+      - uses: actions/checkout@v3
+      
+      - name: Build the mod
+        uses: geode-sdk/build-geode-mod@main
+        with:
+          combine: true
+          export-pdb: true
+          export-symbols: true
+          build-config: ${{ matrix.config.type || 'Release' }}
+          target: ${{ matrix.config.target }}
+
+        
