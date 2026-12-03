@@ -23,4 +23,5 @@ void SetupObjects();
 $on_mod(Loaded) { SetupObjects(); }
 inline void SetupObjects() {
 	GameObjectsFactory::createDecorationObjectConfig(UNIQ_ID("circle_corner"), "CircleCorner.png")->customSetup([](auto a) { a->m_addToNodeContainer = true; })->registerMe();
-	};
+	}
+};
