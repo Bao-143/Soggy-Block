@@ -1,0 +1,54 @@
+{
+	"geode": "6.0.0",
+	"early-load": true,
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "bao143.baogdps2p3",
+	"name": "BaoGDPS 2.3",
+	"version": "v1.1.0",
+	"developers": [ "Bao143", "Arrhythmiagamer23", "lil2kki" ],
+	"description": "https://baogdps.5v.pl",
+	"links": {
+		"source": "https://github.com/Bao-143/BaoGDPS-2.3",
+		"community": "https://discord.gg/ryqQRtACpG"
+	},
+	"dependencies": {
+		"geode.node-ids": {
+			"version": ">=v1.23.3",
+			"required": false
+		},
+		"prevter.imageplus": {
+			"version": ">=v1.0.3",
+			"required": false
+		},
+		"uproxide.happy_textures": {
+			"version": ">=v2.1.14",
+			"required": false
+		},
+		"iandyhd3.infinite_inputs": {
+			"version": ">=v1.0.0",
+			"required": false
+		},
+		"cvolton.misc_bugfixes": {
+			"version": ">=v1.0.0",
+			"required": false
+		}
+	},
+	"resources": {
+		"files": [
+			"resources/*.zip"
+		],
+		"sprites": [
+			"assets/sprites/**/**/*.png"
+		],
+		"spritesheets": {
+			"spritesheet": [
+				"assets/frames/**/**/*.png"
+			]
+		}
+	}
+}
