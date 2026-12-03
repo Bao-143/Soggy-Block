@@ -7,11 +7,11 @@
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "bao143.baogdps2p3",
-	"name": "BaoGDPS 2.3",
-	"version": "v1.1.0",
-	"developers": [ "Bao143", "Arrhythmiagamer23", "lil2kki" ],
-	"description": "https://baogdps.5v.pl",
+	"id": "bao143.soggyblock",
+	"name": "Soggy Block",
+	"version": "v1.0.0",
+	"developer": "Bao143",
+	"description": "Soggy!",
 	"links": {
 		"source": "https://github.com/Bao-143/BaoGDPS-2.3",
 		"community": "https://discord.gg/ryqQRtACpG"
