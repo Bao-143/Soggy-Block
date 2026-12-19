@@ -9,11 +9,15 @@
 	},
 	"id": "bao143.soggyblock",
 	"name": "Soggy Blocks",
-	"version": "v1.2.6",
+	"version": "v1.0.0",
 	"developer": "Bao143",
 	"description": "https://bao143.alwaysdata.net/",
+	"dependencies": {
+		"geode.node-ids": ">=v1.24.0-beta.1",
+		"capeling.soggy-mod": ">=1.2.0"
+	},
 	"links": {
-		"source": "https://github.com/Bao-143/BaoGDPS-2.3",
+		"source": "https://github.com/Bao-143/Soggy-Block",
 		"community": "https://discord.gg/ryqQRtACpG"
 	},
 	"resources": {
@@ -28,5 +32,6 @@
 				"assets/frames/**/**/*.png"
 			]
 		}
-	}
+	},
+		"tags": ["joke"]
 }
