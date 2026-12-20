@@ -3,7 +3,6 @@
 using namespace geode::prelude;
 
 #include <Geode/modify/GameManager.hpp>
-#include <Geode/binding/PlayerObject.hpp>
 
 #include <regex>
 
