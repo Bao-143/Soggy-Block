@@ -29,7 +29,7 @@ inline void SetupObjects() {
         ->registerMe();
         ));
       GameObjectsFactory::registerGameObject(GameObjectsFactory::createRotatedConfig(
-        UNIQ_ID("shine_d_sign_i"), "d_sign_img_01_001.png",
+        UNIQ_ID("soggyplusplus"), "soggy.png",
         ->registerMe();
           )   );
       GameObjectsFactory::registerGameObject(GameObjectsFactory::createDecorationObjectConfig(
