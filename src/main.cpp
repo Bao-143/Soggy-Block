@@ -6,6 +6,7 @@ using namespace geode::prelude;
 #include <Geode/binding/PlayerObject.hpp>
 
 #include <regex>
+
 #include <coree.cpp>
 
 #if __has_include(<bao143.game-objects-factory/main.hpp>)
@@ -23,10 +24,19 @@ void SetupObjects();
 $on_mod(Loaded) { SetupObjects(); }
 inline void SetupObjects() {
   GameObjectsFactory::createDecorationObjectConfig(UNIQ_ID("soggy"),"soggy.png")->customSetup([](auto a) { a->m_addToNodeContainer = true; })->registerMe();
+      GameObjectsFactory::registerGameObject(GameObjectsFactory::createPulseConfig(
+        UNIQ_ID("soggyplus"), "soggy.png"
+        ->registerMe();
+        ));
+      GameObjectsFactory::registerGameObject(GameObjectsFactory::createRotatedConfig(
+        UNIQ_ID("shine_d_sign_i"), "d_sign_img_01_001.png",
+        ->registerMe();
+          )   );
       GameObjectsFactory::registerGameObject(GameObjectsFactory::createDecorationObjectConfig(
         UNIQ_ID("soggyplusplusplus"), "soggyplusplusplus1.png", "soggyplusplusplus2.png"
         ->registerMe();
     ));
+}
 /* 
 #include <iostream>
 using namespace std;
